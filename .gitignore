@@ -1,0 +1,16 @@
+# backend
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+
+# frontend
+node_modules/
+dist/
+.vite/
+*.log
+
+# env
+.env
+.env.local
